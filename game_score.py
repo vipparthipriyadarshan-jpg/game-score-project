@@ -8,4 +8,5 @@ Average_score=(Total_score/Games_played)
 print(f"The player is {Player}")
 print(f"No. of games played is {Games_played}")
 print(f"The total score of game is {Total_score}")
+
 print(f"The average score of matches is{Average_score:.2f}")
